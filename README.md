@@ -1,6 +1,6 @@
-# Simple Workout — Public pages
+# Bulkey — Public pages
 
-This repository hosts the **public-facing pages** for the [Simple Workout](https://apps.apple.com/) iOS app.
+This repository hosts the **public-facing pages** for the [Bulkey](https://apps.apple.com/) iOS app.
 
 - `index.html` — Landing page
 - `privacy-policy.html` — Privacy policy (JP / EN)
@@ -24,6 +24,6 @@ where `pages` is the remote pointing at this repository.
 
 ## License
 
-All content in this repository is for informational purposes relating to the Simple Workout app. Do not redistribute or modify without permission.
+All content in this repository is for informational purposes relating to the Bulkey app. Do not redistribute or modify without permission.
 
-© Simple Workout
+© Bulkey
